@@ -1,0 +1,25 @@
+# swing_deg : demi-tour d'angle minimal pour changer d'etat (voir rep_counter.py).
+# Reglages et bornes choisis sur data/dev/ uniquement (voir docs/EXPERIENCES.md).
+# L'angle 3D de MediaPipe est comprime : un curl complet y descend a 60-98 deg
+# (contre 10-50 deg en 2D) et le bras tendu plafonne a 160-172 deg.
+name: bicep_curl
+label: Curl biceps
+joints: [shoulder, elbow, wrist]
+bilateral: true              # les bras peuvent alterner : un compteur par bras
+space: world
+rep:
+  swing_deg: 30
+concentric: flexion          # l'effort est la montee de la charge
+# Regles de forme : qualite = 1 a "good", 0 a "bad", lineaire entre les deux.
+# views : vues ou la mesure a un sens. Ailleurs, la regle est "non evaluable".
+form:
+  - {name: amplitude, metric: angle_min, good: 95, bad: 120, weight: 40,
+     views: [front, side, oblique], message: "Montez la charge plus haut"}
+  - {name: extension, metric: angle_max, good: 150, bad: 138, weight: 15,
+     views: [front, side, oblique], message: "Tendez le bras en bas"}
+  - {name: coude, metric: upper_arm_range, good: 25, bad: 40, weight: 20,
+     views: [side, oblique], message: "Gardez le coude contre le corps"}
+  - {name: elan, metric: torso_lean_range, good: 12, bad: 25, weight: 15,
+     views: [side, oblique], message: "Ne balancez pas le buste"}
+  - {name: tempo, metric: duration, good: 1.2, bad: 0.6, weight: 10,
+     views: [front, side, oblique], message: "Ralentissez le mouvement"}

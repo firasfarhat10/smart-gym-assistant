@@ -1,0 +1,71 @@
+{
+  "videos": 24,
+  "manual": {
+    "videos": 24,
+    "mae": 0.5,
+    "biais": -0.08,
+    "exact_pct": 70.8,
+    "a_1_pres_pct": 83.3,
+    "erreur_relative_pct": 4.2
+  },
+  "auto": {
+    "videos": 24,
+    "mae": 0.71,
+    "biais": -0.46,
+    "exact_pct": 70.8,
+    "a_1_pres_pct": 83.3,
+    "erreur_relative_pct": 6.0
+  },
+  "by_group": {
+    "Curl biceps, front": {
+      "videos": 4,
+      "mae": 0.75,
+      "biais": 0.25,
+      "exact_pct": 50.0,
+      "a_1_pres_pct": 75.0,
+      "erreur_relative_pct": 6.2
+    },
+    "Curl biceps, side": {
+      "videos": 4,
+      "mae": 0.75,
+      "biais": 0.25,
+      "exact_pct": 50.0,
+      "a_1_pres_pct": 75.0,
+      "erreur_relative_pct": 13.0
+    },
+    "Pompes, front": {
+      "videos": 4,
+      "mae": 0.0,
+      "biais": 0.0,
+      "exact_pct": 100.0,
+      "a_1_pres_pct": 100.0,
+      "erreur_relative_pct": 0.0
+    },
+    "Pompes, side": {
+      "videos": 4,
+      "mae": 0.0,
+      "biais": 0.0,
+      "exact_pct": 100.0,
+      "a_1_pres_pct": 100.0,
+      "erreur_relative_pct": 0.0
+    },
+    "Squat, front": {
+      "videos": 4,
+      "mae": 0.25,
+      "biais": 0.25,
+      "exact_pct": 75.0,
+      "a_1_pres_pct": 100.0,
+      "erreur_relative_pct": 1.8
+    },
+    "Squat, side": {
+      "videos": 4,
+      "mae": 1.25,
+      "biais": -1.25,
+      "exact_pct": 50.0,
+      "a_1_pres_pct": 50.0,
+      "erreur_relative_pct": 8.8
+    }
+  },
+  "recognition_accuracy_pct": 91.7,
+  "fps_mean": 39.3
+}

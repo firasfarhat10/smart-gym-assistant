@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.mp4
+*.mov
+*.avi
+soutenance/
+*.webm
+*.zip
+FICHE_ORALE.md
+results/demo/
+*.pt

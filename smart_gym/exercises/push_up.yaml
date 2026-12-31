@@ -1,0 +1,23 @@
+# swing_deg : demi-tour d'angle minimal pour changer d'etat (voir rep_counter.py).
+# Reglages et bornes choisis sur data/dev/ uniquement (voir docs/EXPERIENCES.md).
+name: push_up
+label: Pompes
+joints: [shoulder, elbow, wrist]
+bilateral: false
+space: image                 # angle 2D : corps horizontal, la profondeur 3D est mal estimee
+rep:
+  swing_deg: 15
+concentric: extension        # l'effort est la remontee
+# Regles de forme : qualite = 1 a "good", 0 a "bad", lineaire entre les deux.
+# views : vues ou la mesure a un sens. Ailleurs, la regle est "non evaluable".
+form:
+  - {name: profondeur, metric: shoulder_above_wrist_cm, good: 20, bad: 30, weight: 40,
+     views: [front, side, oblique], message: "Descendez la poitrine plus bas"}
+  - {name: hanches basses, metric: hip_offset_max, good: 0.07, bad: 0.14, weight: 20,
+     views: [side, oblique], message: "Remontez les hanches, gainez le ventre"}
+  - {name: hanches hautes, metric: hip_offset_min, good: -0.08, bad: -0.16, weight: 20,
+     views: [side, oblique], message: "Baissez les hanches"}
+  - {name: extension, metric: angle_max, good: 155, bad: 145, weight: 10,
+     views: [front, side, oblique], message: "Tendez les bras en haut"}
+  - {name: tempo, metric: duration, good: 1.0, bad: 0.5, weight: 10,
+     views: [front, side, oblique], message: "Ralentissez le mouvement"}

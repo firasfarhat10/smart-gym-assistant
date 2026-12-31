@@ -1,0 +1,11 @@
+# Python 3.11 (3.12 possible). MediaPipe 0.10.21 : derniere version avec mp.solutions.
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+PyYAML==6.0.2
+streamlit==1.41.1
+pandas==2.2.3
+pyarrow==18.1.0   # les versions recentes exigent NumPy 2, incompatible avec MediaPipe 0.10.21
+matplotlib==3.10.0
+imageio-ffmpeg==0.5.1
+pytest==8.3.4

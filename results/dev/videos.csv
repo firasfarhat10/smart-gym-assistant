@@ -1,0 +1,25 @@
+video,exercise,view,reps,pred_manual,pred_auto,recognized,partial,mean_score,reliable_pct,fps,notes
+bicep_curl_s001_good_front.mp4,bicep_curl,front,15,14,14,bicep_curl,0,99.6,100,41.0,derniere rep coupee ; compte par IA
+bicep_curl_s001_good_side.mp4,bicep_curl,side,8,7,1,squat,0,40.0,71,38.4,bras visible seulement ; total 2 bras = 15 ; derniere rep coupee ; compte par IA
+bicep_curl_s002_bad_front.mp4,bicep_curl,front,12,12,12,bicep_curl,0,81.8,100,40.8,compte par IA
+bicep_curl_s002_bad_side.mp4,bicep_curl,side,5,5,5,push_up,0,61.0,79,38.7,bras visible seulement ; total 2 bras = 11 ; premiere et derniere reps coupees ; compte par IA ; recompte par IA
+bicep_curl_s003_good_front.mp4,bicep_curl,front,12,14,14,bicep_curl,0,81.1,100,40.3,derniere rep coupee ; compte par IA
+bicep_curl_s003_good_side.mp4,bicep_curl,side,6,8,6,bicep_curl,0,89.8,77,38.7,bras visible seulement ; total 2 bras = 12 ; commence bras leve ; compte par IA
+bicep_curl_s004_bad_front.mp4,bicep_curl,front,9,9,9,bicep_curl,0,100.0,100,38.5,compte par IA
+bicep_curl_s004_bad_side.mp4,bicep_curl,side,4,4,4,bicep_curl,0,99.5,71,40.4,bras visible seulement ; total 2 bras = 10 ; 1re rep du bras cache vers 2 s confirmee ; compte par IA ; recompte par IA
+push_up_s001_bad_front.mp4,push_up,front,13,13,13,push_up,0,99.7,81,42.2,compte par IA
+push_up_s001_bad_side.mp4,push_up,side,18,18,17,push_up,0,88.1,65,41.8,pompes sur les genoux ; compte par IA
+push_up_s002_good_front.mp4,push_up,front,11,11,11,push_up,0,99.4,80,39.3,compte par IA
+push_up_s002_good_side.mp4,push_up,side,12,12,12,push_up,0,100.0,77,39.4,compte par IA
+push_up_s003_bad_front.mp4,push_up,front,15,15,15,push_up,0,87.7,80,38.3,compte par IA
+push_up_s003_bad_side.mp4,push_up,side,15,15,15,push_up,0,94.2,77,38.2,pompes sur les genoux ; compte par IA ; recompte par IA
+push_up_s004_good_front.mp4,push_up,front,7,7,7,push_up,0,37.6,79,38.8,compte par IA
+push_up_s004_good_side.mp4,push_up,side,7,7,7,push_up,0,62.6,69,39.1,se releve juste apres la derniere rep ; compte par IA
+squat_s001_good_front.mp4,squat,front,17,17,17,squat,0,99.9,100,38.4,compte par IA
+squat_s001_good_side.mp4,squat,side,18,15,15,squat,0,68.2,74,32.8,derniere rep finie sur la derniere image ; compte par IA ; recompte par IA
+squat_s002_bad_front.mp4,squat,front,9,10,10,squat,0,88.8,100,38.3,derniere rep finie sur la derniere image ; compte par IA
+squat_s002_bad_side.mp4,squat,side,8,6,6,squat,0,67.2,77,36.7,derniere remontee coupee ; compte par IA ; recompte par IA
+squat_s003_good_front.mp4,squat,front,20,20,20,squat,0,99.5,100,42.0,descend des la 1re image ; compte par IA
+squat_s003_good_side.mp4,squat,side,19,19,19,squat,0,86.2,88,38.8,commence en bas ; compte par IA ; recompte par IA
+squat_s004_bad_front.mp4,squat,front,11,11,11,squat,0,55.3,100,42.9,commence en bas ; compte par IA
+squat_s004_bad_side.mp4,squat,side,12,12,12,squat,0,94.7,69,40.3,commence en bas ; compte par IA

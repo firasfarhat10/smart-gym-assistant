@@ -1,0 +1,31 @@
+video,exercise,view,reps,pred_manual,pred_auto,recognized,partial,mean_score,reliable_pct,fps,notes
+bicep_curl_s007_good_front.mp4,bicep_curl,front,10,10,10,bicep_curl,0,84.1,100,38.3,3 reps a deux bras puis 7 alternees ; derniere rep coupee ; compte par IA
+bicep_curl_s007_good_side.mp4,bicep_curl,side,6,7,7,bicep_curl,0,91.6,70,36.8,bras visible seulement ; derniere rep coupee ; compte par IA
+bicep_curl_s008_bad_front.mp4,bicep_curl,front,25,25,25,bicep_curl,0,60.3,100,36.4,compte par IA
+bicep_curl_s008_bad_side.mp4,bicep_curl,side,13,14,8,bicep_curl,0,71.3,71,40.0,bras visible seulement ; image floue par moments ; 1re rep deja commencee ; compte par IA
+bicep_curl_s009_good_front.mp4,bicep_curl,front,12,12,12,bicep_curl,0,79.8,100,39.5,deux bras ensemble ; compte par IA
+bicep_curl_s009_good_side.mp4,bicep_curl,side,11,11,11,bicep_curl,0,93.3,64,41.0,deux bras ensemble ; commence bras leve ; compte par IA
+bicep_curl_s010_bad_front.mp4,bicep_curl,front,15,15,15,bicep_curl,0,99.7,100,39.0,derniere rep coupee ; compte par IA
+bicep_curl_s010_bad_side.mp4,bicep_curl,side,8,9,8,bicep_curl,0,94.1,84,41.1,bras visible seulement ; commence bras leve ; compte par IA
+bicep_curl_s011_good_front.mp4,bicep_curl,front,17,17,17,bicep_curl,0,99.5,100,38.3,compte par IA
+bicep_curl_s011_good_side.mp4,bicep_curl,side,9,13,12,bicep_curl,0,84.1,71,39.6,bras visible seulement ; scene sombre ; compte par IA
+push_up_s007_bad_front.mp4,push_up,front,9,9,9,push_up,0,100.0,74,39.3,se met a genoux apres la derniere rep ; compte par IA
+push_up_s007_bad_side.mp4,push_up,side,8,9,9,push_up,0,99.9,77,41.1,commence en bas ; compte par IA
+push_up_s008_good_front.mp4,push_up,front,8,8,8,push_up,0,90.6,79,40.2,compte par IA
+push_up_s008_good_side.mp4,push_up,side,8,8,8,push_up,0,93.2,76,39.4,se releve juste apres la derniere rep ; compte par IA
+push_up_s009_bad_front.mp4,push_up,front,7,12,12,push_up,0,66.1,55,38.0,commence en bas ; compte par IA
+push_up_s009_bad_side.mp4,push_up,side,7,6,6,push_up,0,68.7,77,38.9,A VERIFIER : faible amplitude ; compte par IA
+push_up_s010_bad_front.mp4,push_up,front,9,9,9,push_up,0,94.7,78,39.4,compte par IA
+push_up_s010_bad_side.mp4,push_up,side,8,8,8,push_up,0,98.5,74,42.3,pompes sur les genoux ; commence en bas ; compte par IA
+push_up_s011_bad_front.mp4,push_up,front,6,7,6,push_up,0,91.9,75,39.2,compte par IA
+push_up_s011_bad_side.mp4,push_up,side,5,5,5,push_up,0,97.2,76,41.5,commence en bas ; compte par IA
+squat_s007_good_front.mp4,squat,front,15,14,14,squat,0,95.7,97,40.6,derniere rep finie sur la derniere image ; compte par IA
+squat_s007_good_side.mp4,squat,side,15,15,15,squat,0,83.4,60,38.8,commence en bas ; derniere rep finie sur la derniere image ; compte par IA
+squat_s008_bad_front.mp4,squat,front,21,19,19,squat,0,44.0,100,39.9,derniere rep finie sur la derniere image ; compte par IA
+squat_s008_bad_side.mp4,squat,side,22,22,22,squat,0,78.0,69,40.6,image floue par moments ; derniere rep finie sur la derniere image ; compte par IA
+squat_s009_good_front.mp4,squat,front,10,10,10,squat,0,100.0,100,39.8,compte par IA
+squat_s009_good_side.mp4,squat,side,9,9,9,squat,0,97.1,71,36.7,commence en bas ; compte par IA
+squat_s010_bad_front.mp4,squat,front,15,15,15,squat,0,98.5,100,38.7,derniere rep finie sur la derniere image ; compte par IA
+squat_s010_bad_side.mp4,squat,side,15,15,15,squat,0,91.3,67,37.9,compte par IA
+squat_s011_good_front.mp4,squat,front,13,13,13,squat,0,91.8,99,39.2,faible amplitude ; compte par IA
+squat_s011_good_side.mp4,squat,side,13,14,14,squat,0,96.8,70,40.3,A VERIFIER : scene sombre ; faible amplitude ; commence a moitie descendu ; compte par IA

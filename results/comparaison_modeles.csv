@@ -1,0 +1,4 @@
+modele,videos,erreur_moyenne,exact_pct,a_1_pres_pct,pose_detectee_pct,fps_pose,erreur_bicep_curl,erreur_push_up,erreur_squat
+mediapipe-3d,24,0.5,70.8,83.3,95.8,36.2,0.75,0.0,0.75
+mediapipe-2d,24,0.88,66.7,79.2,95.8,38.1,1.38,0.0,1.25
+yolo11n-pose.pt,24,2.33,41.7,62.5,99.0,17.1,3.25,0.75,3.0

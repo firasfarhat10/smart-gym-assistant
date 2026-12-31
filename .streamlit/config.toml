@@ -1,0 +1,8 @@
+[server]
+maxUploadSize = 1000  # Mo : une video de telephone peut etre lourde
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#257de0"

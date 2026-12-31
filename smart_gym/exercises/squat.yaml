@@ -1,0 +1,21 @@
+# swing_deg : demi-tour d'angle minimal pour changer d'etat (voir rep_counter.py).
+# Reglages et bornes choisis sur data/dev/ uniquement (voir docs/EXPERIENCES.md).
+name: squat
+label: Squat
+joints: [hip, knee, ankle]   # angle du genou (le repo d'origine utilisait la hanche)
+bilateral: false             # les deux jambes bougent ensemble : un seul signal
+space: world                 # angle 3D : de face, le raccourci fausse l'angle 2D
+rep:
+  swing_deg: 25
+concentric: extension        # l'effort est la remontee
+# Regles de forme : qualite = 1 a "good", 0 a "bad", lineaire entre les deux.
+# views : vues ou la mesure a un sens. Ailleurs, la regle est "non evaluable".
+form:
+  - {name: profondeur, metric: hip_above_knee_cm, good: 18, bad: 35, weight: 40,
+     views: [front, side, oblique], message: "Descendez plus bas"}
+  - {name: dos, metric: torso_lean_max, good: 45, bad: 65, weight: 25,
+     views: [side, oblique], message: "Redressez le buste"}
+  - {name: genoux, metric: knee_ankle_ratio, good: 0.9, bad: 0.6, weight: 25,
+     views: [front], message: "Poussez les genoux vers l'extérieur"}
+  - {name: tempo, metric: duration, good: 1.3, bad: 0.7, weight: 10,
+     views: [front, side, oblique], message: "Ralentissez le mouvement"}
